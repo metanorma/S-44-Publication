@@ -4,12 +4,12 @@
 [[sec-introduction-6]]
 === Introduction
 
-<<bm-metadata,Metadata>> is fundamental to ensure that survey data is correctly understood and utilised as required for chart production or other purposes.  This Standard identifies the minimum <<bm-metadata,metadata>> that is to be provided with hydrographic surveys conducted for safety of navigation.  Where additional <<bm-metadata,metadata>> is available this should be included to enhance the value of the survey data for other uses.  Examples of <<bm-metadata,metadata>> are shown in paragraph 6.2. 
+<<bm-metadata,Metadata>> is fundamental to ensure that survey data is correctly understood and utilised as required for chart production or other purposes. This Standard identifies the minimum <<bm-metadata,metadata>> that is to be provided with hydrographic surveys conducted for safety of navigation. Where additional <<bm-metadata,metadata>> is available this should be included to enhance the value of the survey data for other uses. Examples of <<bm-metadata,metadata>> are shown in paragraph 6.2. 
 
 [[sec-metadata-content]]
 === Metadata Content
 
-<<bm-metadata,Metadata>> can be provided in any format such as in the Report of Survey or embedded within a specific <<bm-metadata,metadata>> file.  The chosen format should support discovery, clarity of understanding, and software compatibility.  Each hydrographic office or authority may adopt <<bm-metadata,metadata>> requirements beyond that specified here and should develop and document a list of additional <<bm-metadata,metadata>> used for their survey data.  The table below should be seen as a schema, and not a final data model.
+<<bm-metadata,Metadata>> can be provided in any format such as in the Report of Survey or embedded within a specific <<bm-metadata,metadata>> file. The chosen format should support discovery, clarity of understanding, and software compatibility. Each hydrographic office or authority may adopt <<bm-metadata,metadata>> requirements beyond that specified here and should develop and document a list of additional <<bm-metadata,metadata>> used for their survey data. The table below should be seen as a schema, and not a final data model.
 
 <<bm-metadata,Metadata>> should be comprehensive, but should include, as a minimum, information on:
 
@@ -55,7 +55,7 @@ Frame
 
 (Vertical Datum)  
 
-&  Separation Model  
+& Separation Model  
 .2+a|Including ties to a geodetic reference frame based on ITRS (e.g. WGS84) and epoch information, if a local reference frame or realisation is used  
 
 Separation model should be defined when used  
@@ -94,4 +94,4 @@ E.g. multibeam, lidar, satellite imagery  
 |Percent of area surveyed using a systematic method of detecting features; aligned with  link:https://iho.int/en/standards-and-specifications[S-101 ‘features detected’, ‘least depth of detected features measured’, ‘significant features detected’]   
 |===
 
-<<bm-metadata,Metadata>> should be an integral part of the digital survey record and preferably conform to the table above.  If this is not feasible, similar information should be included in the documentation of a survey.
+<<bm-metadata,Metadata>> should be an integral part of the digital survey record and preferably conform to the table above. If this is not feasible, similar information should be included in the documentation of a survey.
