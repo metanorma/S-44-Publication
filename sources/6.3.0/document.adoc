@@ -8,7 +8,7 @@
 :copyright-year: 2026
 :status: in-force
 :committee: hssc
-:toclevels: 3
+:toclevels: 1
 :mn-document-class: iho
 :mn-output-extensions: xml,html,doc,pdf,rxl
 :local-cache-only:
@@ -16,6 +16,18 @@
 :imagesdir: images
 
 // Cover photograph extracted from the source document; the metanorma-iho flavor renders the publication cover from the bibliographic metadata above.
+
+[.preface]
+== metanorma-extension
+
+=== user-css
+
+[source]
+----
+.highlight {
+ background-color: #f79646;;
+}
+----
 
 include::sections/00-front-matter.adoc[]
 
@@ -41,3 +53,4 @@ include::sections/ac-quality-control.adoc[]
 
 include::sections/ad-gridded-bathymetry.adoc[]
 
+include::sections/99-acknowledgements.adoc[]
