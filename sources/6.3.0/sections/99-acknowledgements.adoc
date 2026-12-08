@@ -1,0 +1,45 @@
+[heading=acknowledgements]
+== {blank}
+
+The Chair of the Hydrographic Surveys Project Team, Christophe VRIGNAUD (France, Shom), supported by the Vice-Chair Nickolás DE ANDRADE ROSCHER (Brazil, DHN) and the IHO Secretariat, would like to thank the following participants (in alphabetic order) for their efforts and contributions:
+
+Sejin Ahn, Republic of Korea (KHRA) +
+Anderson Barbosa da Cruz Peçanha, Brazil (DHN) +
+Erik Biscotti, Italy (IIM) +
+Vidar Bøe, Norway (NHS) +
+James Chapman, UK (UKHO) +
+Andrew Coulls, Australia (AHO)+
+Rodrigo de Campos Carvalho, Brazil (DHN) +
+Cristina Monteiro, Portugal (IH) +
+David Dodd, Expert Contributor (IIC Technologies) +
+Marco Filippone, Expert Contributor (Fugro) +
+Maxim Frits Van Norden, Expert Contributor (University of Southern Mississippi) +
+Fabien Germond, Expert Contributor (iXblue) +
+Megan Greenaway, USA (NOAA) +
+Florian Imperadori, France (Shom) +
+Iji Kim, Republic of Korea (KHOA) +
+Jean Laporte, Expert Contributor (ARGANS) +
+Kwanchang Lim, Republic of Korea (KHOA) +
+John Loog, Netherlands (NLHO) +
+Jean-Guy Nistad, Germany (BSH) +
+JongYeon Park, Republic of Korea (KHOA) +
+Hugh Parker, Expert Contributor (Fugro) +
+David Parker, UK (UKHO) +
+Stephen Parsons, Canada (CHS) +
+Alistair Philip, UK (UKHO) +
+Ronan Pronost, France (Shom) +
+Misty Savell, USA (NGA) +
+Thierry Schmitt, France (Shom) +
+Iain Slade, Expert Contributor (IFHS) +
+Diego Tartarini, Italy (IIM) +
+Matthew Thompson, USA (NAVOCEANO) +
+David Vincentelli, Expert Contributor (iXblue and IFHS) +
+James Walton, Expert Contributor (AML) +
+Neil Weston, USA (NOAA) +
+Enrico Zanone, Italy (IIM) +
+Anders Åkerberg, Sweden (SMA) +
+Hans Öiås, Sweden (SMA)
+
+Special thanks to Richard Powell (USA, NOAA) for the cover image.
+
+The revisions from edition 6.2.0 to 6.3.0 were made by the IHO Hydrographic Surveys Working Group (HSWG) S-44 Drafting Team. HSWG is led by David PARKER, UK (UKHO), Megan GREENAWAY, USA (NOAA), Commander Carlos R Videira MARQUES, Portugal (Instituto Hidrográfico) and Lilei LV China (MSA).
