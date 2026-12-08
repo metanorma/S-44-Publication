@@ -11,13 +11,13 @@ them is fully included in IHO Publication C-13, _Manual on Hydrography_
 
 This Publication (S-44) defines the standard applicable to hydrographic surveys and takes its place amongst the other International Hydrographic Organization (IHO) publications, designed to improve the safety of navigation, knowledge, and protection of the marine environment.
 
-Formal discussions on establishing standards for hydrographic surveys began at the 7^th^ International Hydrographic Conference (IHC) in 1957.  The 1^st^ edition of S-44 entitled “Accuracy Standards Recommended for Hydrographic Surveys” was published in January 1968.  Since then, the IHO has endeavoured to update this standard regularly to keep pace with the existing technologies and methods.  Four successive editions have thus been released since the 1968 original issue: the 2^nd^ edition was published in 1982, the 3^rd^ in 1987, the 4^th^ in 1998, and finally, the 5^th^ edition in 2008.  The point of these being to maintain continuity of the original idea throughout successive changes.
+Formal discussions on establishing standards for hydrographic surveys began at the 7^th^ International Hydrographic Conference (IHC) in 1957. The 1^st^ edition of S-44 entitled “Accuracy Standards Recommended for Hydrographic Surveys” was published in January 1968. Since then, the IHO has endeavoured to update this standard regularly to keep pace with the existing technologies and methods. Four successive editions have thus been released since the 1968 original issue: the 2^nd^ edition was published in 1982, the 3^rd^ in 1987, the 4^th^ in 1998, and finally, the 5^th^ edition in 2008. The point of these being to maintain continuity of the original idea throughout successive changes.
 
-By Circular Letter (CL) 68/2016 of 20 December 2016, the IHO established a Hydrographic Surveys Project Team (HSPT) tasked with updating the standard and in its CL 26/2017 further defined the composition of the team.  The HSPT tasks consisted of three goals: firstly, evaluate the 5^th^ edition of the standard; secondly, prepare an S-44 6^th^ edition; and finally, if necessary, set up a permanent Working Group tasked with addressing all hydrographic surveys concerns.  The HSPT team was comprised of representatives from the IHO Member States, observers from international organisations (IFHS and FIG), other expert contributors, and the Secretariat of the IHO.
+By Circular Letter (CL) 68/2016 of 20 December 2016, the IHO established a Hydrographic Surveys Project Team (HSPT) tasked with updating the standard and in its CL 26/2017 further defined the composition of the team. The HSPT tasks consisted of three goals: firstly, evaluate the 5^th^ edition of the standard; secondly, prepare an S-44 6^th^ edition; and finally, if necessary, set up a permanent Working Group tasked with addressing all hydrographic surveys concerns. The HSPT team was comprised of representatives from the IHO Member States, observers from international organisations (IFHS and FIG), other expert contributors, and the Secretariat of the IHO.
 
-Hydrographic technologies and requirements are continually evolving, as is the expanding community of users.  While hydrographers logically follow these changes, the S-44 standard needs to continue to evolve in order to remain the international reference for hydrographic surveys. 
+Hydrographic technologies and requirements are continually evolving, as is the expanding community of users. While hydrographers logically follow these changes, the S-44 standard needs to continue to evolve in order to remain the international reference for hydrographic surveys. 
 
-In the creation of this edition, the IHO Hydrographic Surveys Project Team liaised with the hydrographic community and received input from IHO stakeholders (including industry).  This input was crucial to express the needs of the community and drive the updates of this edition, while remaining committed to the IHO mandate.
+In the creation of this edition, the IHO Hydrographic Surveys Project Team liaised with the hydrographic community and received input from IHO stakeholders (including industry). This input was crucial to express the needs of the community and drive the updates of this edition, while remaining committed to the IHO mandate.
 
 By Circular Letter (CL) 36/2020 of 09 November 2020, the IHO established the Hydrographic Surveys Working Group (HSWG). One of the main objectives of the group is to review and maintain this standard at regular intervals. As such, HSWG determined this standard should be evaluated for revision on a two-year cycle.
 
@@ -25,17 +25,17 @@ By Circular Letter (CL) 36/2020 of 09 November 2020, the IHO established the Hyd
 [[front-introduction]]
 == Introduction
 
-This publication aims to provide a set of standards for hydrographic surveys and a tool for classification of bathymetric and supporting oceanographic datasets, primarily used to compile navigational charts essential for the safety of navigation, knowledge and the protection of the marine environment.  It specifies the *minimum standards* to be achieved for applicable data based on the intended use.  Where and when necessary, hydrographic offices or organisations are encouraged to define more stringent or specific requirements as national or regional realisations of the standard.  This publication does not contain procedures for setting up equipment, conducting the survey, or for processing the resultant data.  IHO Publication C-13, _Manual on Hydrography,_ should be consulted for information on those topics (downloadable from the IHO homepage: link:https://iho.int/[www.iho.int]).
+This publication aims to provide a set of standards for hydrographic surveys and a tool for classification of bathymetric and supporting oceanographic datasets, primarily used to compile navigational charts essential for the safety of navigation, knowledge and the protection of the marine environment. It specifies the *minimum standards* to be achieved for applicable data based on the intended use. Where and when necessary, hydrographic offices or organisations are encouraged to define more stringent or specific requirements as national or regional realisations of the standard. This publication does not contain procedures for setting up equipment, conducting the survey, or for processing the resultant data. IHO Publication C-13, _Manual on Hydrography,_ should be consulted for information on those topics (downloadable from the IHO homepage: link:https://iho.int/[www.iho.int]).
 
-In this edition, a new, more stringent Exclusive Order has been introduced.  The use of Exclusive Order should be limited to areas with exceptional conditions and specific requirements.  The pre-existing orders for safety of navigation surveys have kept the same names, but their interpretation has changed from the previous edition due to the introduction of the <<bm-bathymetric-coverage,bathymetric coverage>> concept.  Special Order now explicitly requires full <<bm-bathymetric-coverage,bathymetric coverage>>.  Furthermore, the orders have been divided into requirements above and below the vertical reference frame.
+In this edition, a new, more stringent Exclusive Order has been introduced. The use of Exclusive Order should be limited to areas with exceptional conditions and specific requirements. The pre-existing orders for safety of navigation surveys have kept the same names, but their interpretation has changed from the previous edition due to the introduction of the <<bm-bathymetric-coverage,bathymetric coverage>> concept. Special Order now explicitly requires full <<bm-bathymetric-coverage,bathymetric coverage>>. Furthermore, the orders have been divided into requirements above and below the vertical reference frame.
 
-This edition encourages the use of S-44 for purposes beyond the safety of navigation.  It introduces the concept of a <<sec-matrix-description,Matrix>> of parameters and data types to define realisations of survey standards and specifications.  This <<sec-matrix-description,Matrix>> alone is not a standard.  It should be considered as a reference tool for specifying, as appropriate, the requirements for dedicated surveys, and for the broader classification of surveys.  It is, by design, expandable and can evolve in future S-44 versions.  <<annex-matrix-guidance>> provides guidance on how the Matrix can be used for specification and classification of surveys.
+This edition encourages the use of S-44 for purposes beyond the safety of navigation. It introduces the concept of a <<sec-matrix-description,Matrix>> of parameters and data types to define realisations of survey standards and specifications. This <<sec-matrix-description,Matrix>> alone is not a standard. It should be considered as a reference tool for specifying, as appropriate, the requirements for dedicated surveys, and for the broader classification of surveys. It is, by design, expandable and can evolve in future S-44 versions. <<annex-matrix-guidance>> provides guidance on how the Matrix can be used for specification and classification of surveys.
 
-S-44 vocabulary has been revised to better align with references typically used in metrology (e.g. Guide to the expression of uncertainty in measurement).  Horizontal positioning standards for aids to navigation have been revised and standards for their vertical positioning have been added.  Emphasis has been placed upon the main components of hydrographic surveys while being technology independent.
+S-44 vocabulary has been revised to better align with references typically used in metrology (e.g. Guide to the expression of uncertainty in measurement). Horizontal positioning standards for aids to navigation have been revised and standards for their vertical positioning have been added. Emphasis has been placed upon the main components of hydrographic surveys while being technology independent.
 
-While the hydrographic surveyor may have some flexibility on how to conduct survey operations, it remains the decision of the responsible authority on whether the standard has been achieved.  Furthermore, the surveyor is an essential component of the survey process and must possess sufficient knowledge and experience to be able to operate the system to the required standard.  Measuring this can be difficult, although surveying qualifications and professional accreditation schemes may be a basis in making this assessment.  Available education in this field is (amongst others) Category A and/or B educational programme formed by International Board on Standards of Competence for Hydrographic Surveyors and Nautical Cartographers (IBSC), International Hydrographic Organization (IHO), International Federation of Surveyors (FIG), International Cartographic Association (ICA).
+While the hydrographic surveyor may have some flexibility on how to conduct survey operations, it remains the decision of the responsible authority on whether the standard has been achieved. Furthermore, the surveyor is an essential component of the survey process and must possess sufficient knowledge and experience to be able to operate the system to the required standard. Measuring this can be difficult, although surveying qualifications and professional accreditation schemes may be a basis in making this assessment. Available education in this field is (amongst others) Category A and/or B educational programme formed by International Board on Standards of Competence for Hydrographic Surveyors and Nautical Cartographers (IBSC), International Hydrographic Organization (IHO), International Federation of Surveyors (FIG), International Cartographic Association (ICA).
 
-The information contained in annexes <<annex-guidelines-quality-management>>, <<annex-guidance-priori>>, and <<annex-gridded-bathymetry>> provide some guidance on <<annex-guidelines-quality-management,quality control>>, data processing, and considerations for gridded bathymetry.  These Annexes are not an integral part of the S-44 Standards and will be removed when the information therein is fully incorporated into IHO Publication C-13, _Manual on Hydrography_.
+The information contained in annexes <<annex-guidelines-quality-management>>, <<annex-guidance-priori>>, and <<annex-gridded-bathymetry>> provide some guidance on <<annex-guidelines-quality-management,quality control>>, data processing, and considerations for gridded bathymetry. These Annexes are not an integral part of the S-44 Standards and will be removed when the information therein is fully incorporated into IHO Publication C-13, _Manual on Hydrography_.
 
 NOTE: The publication of this new edition of the standard does not invalidate surveys, or the safety of navigation products based on surveys conducted in accordance with previous editions.
 
@@ -135,7 +135,7 @@ Formatting:
 [[front-glossary]]
 == Glossary
 
-NOTE: The terms defined below are those most relevant to this publication.  A much larger selection of terms is defined in IHO Special Publication S-32 (Hydrographic Dictionary) and should be consulted if the required term is not listed below.  If a term listed below has a different definition in S-32, the definition given below should be used in relation to the standards presented herein.
+NOTE: The terms defined below are those most relevant to this publication. A much larger selection of terms is defined in IHO Special Publication S-32 (Hydrographic Dictionary) and should be consulted if the required term is not listed below. If a term listed below has a different definition in S-32, the definition given below should be used in relation to the standards presented herein.
 
 For the purpose of this Publication the words:
 
@@ -163,7 +163,7 @@ Terms that are only used within the Annexes are not included in this Glossary; t
 *Correction:* Compensation applied to a measured or computed value to adjust for an assessed systematic error.
 
 [[bm-error]]
-*Error:* Difference between a measured or computed value and  its true value.  Errors can be categorised as <<bm-systematic-error,systematic>> or random errors (see S-32).
+*Error:* Difference between a measured or computed value and its true value. Errors can be categorised as <<bm-systematic-error,systematic>> or random errors (see S-32).
 
 [[bm-feature]]
 *Feature*: Any object, whether natural or manmade, which is distinct from the surrounding area.
@@ -184,7 +184,7 @@ Terms that are only used within the Annexes are not included in this Glossary; t
 *Significant Feature:* <<bm-feature,Feature>> that poses a potential danger to navigation or object one would expect to see depicted on a nautical chart or product.
 
 [[bm-systematic-error]]
-*Standard Deviation:*  A measure of the spread or dispersion of a sample of errors around the sample mean error. It quantifies precision rather than accuracy.
+*Standard Deviation:* A measure of the spread or dispersion of a sample of errors around the sample mean error. It quantifies precision rather than accuracy.
 
 *Surface current:* The horizontal motion of water at a navigationally significant depth, or the vertical average over a depth, represented as a velocity vector (that is, speed and direction). Depths may extend from the sea surface down to 25 metres. 
 
@@ -193,16 +193,16 @@ Terms that are only used within the Annexes are not included in this Glossary; t
 *Surface current speed:* The speed (rate of change of position over time) (in knots) of a surface current.
 
 [[bm-total-horizontal-uncertainty]]
-*Total horizontal uncertainty (THU):* Component of <<bm-total-propagated-uncertainty,total propagated uncertainty>> (TPU) calculated in the horizontal dimension.  <<bm-total-horizontal-uncertainty,THU>> is a two-dimensional quantity with all contributing horizontal measurement uncertainties included.
+*Total horizontal uncertainty (THU):* Component of <<bm-total-propagated-uncertainty,total propagated uncertainty>> (TPU) calculated in the horizontal dimension. <<bm-total-horizontal-uncertainty,THU>> is a two-dimensional quantity with all contributing horizontal measurement uncertainties included.
 
 [[bm-total-propagated-uncertainty]]
 *Total propagated uncertainty (TPU):* Three dimensional <<bm-uncertainty,uncertainty>> obtained using all contributing <<bm-uncertainty,uncertainties>> associated with the input quantities in a measurement model.
 
 [[bm-total-vertical-uncertainty]]
-*Total vertical uncertainty (TVU):* Component of <<bm-total-propagated-uncertainty,total propagated uncertainty>> (TPU) calculated in the vertical dimension.  <<bm-total-vertical-uncertainty,TVU>> is a one-dimensional quantity with all contributing vertical measurement uncertainties included.
+*Total vertical uncertainty (TVU):* Component of <<bm-total-propagated-uncertainty,total propagated uncertainty>> (TPU) calculated in the vertical dimension. <<bm-total-vertical-uncertainty,TVU>> is a one-dimensional quantity with all contributing vertical measurement uncertainties included.
 
 [[bm-uncertainty]]
-*Uncertainty:* Estimate characterising the range of values within which the true value of a measurement is expected to lie as defined within a particular <<bm-confident-level,confidence level>>.  It is expressed as a positive value.
+*Uncertainty:* Estimate characterising the range of values within which the true value of a measurement is expected to lie as defined within a particular <<bm-confident-level,confidence level>>. It is expressed as a positive value.
 
 [[glossary-underkeel-clearance]]
 *Underkeel Clearance:* Distance between the lowest point of the ship's hull and the seabed, riverbed, etc.

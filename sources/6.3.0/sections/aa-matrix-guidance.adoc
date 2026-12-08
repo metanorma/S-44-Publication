@@ -5,15 +5,15 @@
 [[sec-introduction-8]]
 === Introduction
 
-The <<sec-matrix-description,Matrix>>, as presented in <<sec-matrix>>, includes a range of selectable criteria for hydrographic survey parameters / data types.  It is organised by the following data classes: Bathymetry, Other Positioning, Surface Current, and Nature of the Bottom.
+The <<sec-matrix-description,Matrix>>, as presented in <<sec-matrix>>, includes a range of selectable criteria for hydrographic survey parameters / data types. It is organised by the following data classes: Bathymetry, Other Positioning, Surface Current, and Nature of the Bottom.
 
-The criteria are derived through a series of alphanumeric codes which reference the cells in the <<sec-matrix-description,Matrix>>.  A criterion requires three characters to reference a cell address:
+The criteria are derived through a series of alphanumeric codes which reference the cells in the <<sec-matrix-description,Matrix>>. A criterion requires three characters to reference a cell address:
 
 . The first character is a capital letter denoting the class of data.
 . The second character is a lower-case letter referencing the intended criteria by row.
 . The third character is a number referencing the intended criteria value by column.
 
-The string should include only those parameters and data types required for both specification and classification of surveys.  Omission of a cell reference indicates that there is no requirement for the associated criteria and that “0” should be used in required formulas.
+The string should include only those parameters and data types required for both specification and classification of surveys. Omission of a cell reference indicates that there is no requirement for the associated criteria and that “0” should be used in required formulas.
 
 [[tbl-matrix-classes-and-description]]
 .Matrix Classes and Description
@@ -49,7 +49,7 @@ image::figure-example-pb4-derivation-of-fixed-aids-features-significant-to.png[]
 
 ==== Table Examples
 
-The following table presents two examples of “Matrix Realisations”: Order 1a Surveys, and a Customised Specification.  This table includes the values associated with a <<sec-matrix-description,Matrix>> cell.  Although it may be helpful to provide those values in a technical specification for a survey, it is not explicitly necessary to communicate the requirement.  Cells in colour highlight the differences between Order 1a and the customised specification, which is more demanding. Where no value exists for the specified survey order (e.g. third column below), the user must select customised values from the Matrix table.
+The following table presents two examples of “Matrix Realisations”: Order 1a Surveys, and a Customised Specification. This table includes the values associated with a <<sec-matrix-description,Matrix>> cell. Although it may be helpful to provide those values in a technical specification for a survey, it is not explicitly necessary to communicate the requirement. Cells in colour highlight the differences between Order 1a and the customised specification, which is more demanding. Where no value exists for the specified survey order (e.g. third column below), the user must select customised values from the Matrix table.
 
 [[tbl-11]]
 [%unnumbered,cols="^a,<a,^a,^a,^a,^a,^a,^a"]
@@ -278,7 +278,7 @@ Classified according to the S-44 Matrix as:
 
 _Ba8, Bb3, Bc8, Bd6, Be5 (≤40m), Bf3 (>40m), Bg9, ≤Bh9, Pa6, Pb3, Pc3, Pd2, Pe2, Pf3, Pg2, Ph3, Pi4, Wa1, Wb5._
 
-Can be divided into the separate parts as not all parameters need to be surveyed at all times depending on area and survey specification requirements.  Classified according to the S-44 Matrix as:
+Can be divided into the separate parts as not all parameters need to be surveyed at all times depending on area and survey specification requirements. Classified according to the S-44 Matrix as:
 
  - Bathymetry: _Ba8, Bb3, Bc8, Bd6, Be5 (≤40m), Bf3 (>40m), Bg9, ≤ Bh9_
 
@@ -774,7 +774,7 @@ a|As Req to GT
 [[bm-note-2-bis]]
 [NOTE]
 ====
-PHY = Physical Sampling.  VIS = Visual Analysis.  LAB = Laboratory Analysis.  INF = Inference Technique.  w/ = With.  GT = Ground Truth.  As Req to GT = As Required to Ground Truth any Inference Technique.
+PHY = Physical Sampling. VIS = Visual Analysis. LAB = Laboratory Analysis. INF = Inference Technique. w/ = With. GT = Ground Truth. As Req to GT = As Required to Ground Truth any Inference Technique.
 ====
 
 [%portrait]

@@ -4,24 +4,24 @@
 [[sec-introduction-7]]
 === Introduction
 
-As in previous editions, this edition of S-44 presents key elements of safety of navigation survey specifications in table format.  This edition has two Tables (<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,2>>) and provides a new specification <<sec-matrix-description,Matrix>> for added flexibility for other types of hydrographic surveys carried out for purposes beyond safety of navigation.  The new <<sec-matrix-description,Matrix>> allows for customisation and enhancement of safety of navigation survey standards.
+As in previous editions, this edition of S-44 presents key elements of safety of navigation survey specifications in table format. This edition has two Tables (<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,2>>) and provides a new specification <<sec-matrix-description,Matrix>> for added flexibility for other types of hydrographic surveys carried out for purposes beyond safety of navigation. The new <<sec-matrix-description,Matrix>> allows for customisation and enhancement of safety of navigation survey standards.
 
 [[sec-safety-of-navigation-standards]]
 === Safety of Navigation Standards
 
-Minimum bathymetry standards are defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>>.  Other minimum standards for positioning and surface current measurement parameters are defined in <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>>.  Both tables must be read in conjunction with the detailed text in this document.
+Minimum bathymetry standards are defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>>. Other minimum standards for positioning and surface current measurement parameters are defined in <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>>. Both tables must be read in conjunction with the detailed text in this document.
 
-As stated above, all standards defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> are included in the specification <<sec-matrix-description,Matrix>> within ranges of specification values which are available to enhance and customise safety of navigation surveys.  Although the <<sec-matrix-description,Matrix>> is available for this purpose, its usage must not reduce the minimum standards defined for safety of navigation survey orders.  See Annex A for guidance on how to use the Specification <<sec-matrix-description,Matrix>>.
+As stated above, all standards defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> are included in the specification <<sec-matrix-description,Matrix>> within ranges of specification values which are available to enhance and customise safety of navigation surveys. Although the <<sec-matrix-description,Matrix>> is available for this purpose, its usage must not reduce the minimum standards defined for safety of navigation survey orders. See Annex A for guidance on how to use the Specification <<sec-matrix-description,Matrix>>.
 
 [[sec-bathymetry-standards]]
 ==== Bathymetry Standards
 
-<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> defines minimum bathymetry standards for safety of navigation surveys.  The standards are intended to be purpose specific but technology independent in design.  The order achieved for bathymetry data (<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>>) may be assessed independently of order achieved for other positioning data (<<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>>), so as not to unnecessarily degrade the representation of quality of bathymetry in nautical charts and products.  <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> follows.
+<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> defines minimum bathymetry standards for safety of navigation surveys. The standards are intended to be purpose specific but technology independent in design. The order achieved for bathymetry data (<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>>) may be assessed independently of order achieved for other positioning data (<<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>>), so as not to unnecessarily degrade the representation of quality of bathymetry in nautical charts and products. <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> follows.
 
 [[sec-other-positioning-standards-tidal-stream-and-currents]]
 ==== Other Positioning Standards, Tidal Stream and Currents
 
-<<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> defines minimum navigational aid, structural, and topographic positioning standards for safety of navigation surveys above the vertical datum.  It also includes minimum standards for angular measurement in relation to leading lines, sector lights, and similar aids to navigation used on an established course or heading.  Finally, requirements are set for direction and speed measurements for tidal stream and current.  These standards only apply where such measurements are required for the survey.  <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> follows.
+<<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> defines minimum navigational aid, structural, and topographic positioning standards for safety of navigation surveys above the vertical datum. It also includes minimum standards for angular measurement in relation to leading lines, sector lights, and similar aids to navigation used on an established course or heading. Finally, requirements are set for direction and speed measurements for tidal stream and current. These standards only apply where such measurements are required for the survey. <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> follows.
 
 [%landscape]
 <<<
@@ -194,9 +194,9 @@ a|200%
 [[sec-table-2-other-minimum-standards-for-safety-of-navigation-sur]]
 === TABLE 2 - Other Minimum Standards for Safety of Navigation Surveys
 
-To be read in conjunction with the full text set out in this document.  Standards for <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> data types only apply where such measurements are required for the survey.
+To be read in conjunction with the full text set out in this document. Standards for <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> data types only apply where such measurements are required for the survey.
 
-m = metres.  All <<bm-uncertainty,uncertainties>> at 95% <<bm-confident-level,confidence level>>. * = Matrix Reference.
+m = metres. All <<bm-uncertainty,uncertainties>> at 95% <<bm-confident-level,confidence level>>. * = Matrix Reference.
 
 [[tbl-5]]
 [%unnumbered,cols="^a,^a,^a,^a,^a,^a,^a,^a"]
@@ -374,11 +374,11 @@ h|*Surface Current Speed*
 [[sec-matrix-description]]
 === Matrix Description
 
-The Specification <<sec-matrix-description,Matrix>> provides a range of selectable criteria for bathymetric parameters and other data types collected, reported, and delivered as part of a hydrographic survey.  It is introduced to allow flexibility and customisation in the tasking and assessing of hydrographic surveys, accommodation of new and emerging technologies, and inclusion of hydrographic surveys conducted for purposes other than safety of navigation.  By design, it is expandable and can evolve in future S-44 editions.  The Matrix can be used both as a tool when specifying a survey, but also as a tool for classification of data after a completed survey.
+The Specification <<sec-matrix-description,Matrix>> provides a range of selectable criteria for bathymetric parameters and other data types collected, reported, and delivered as part of a hydrographic survey. It is introduced to allow flexibility and customisation in the tasking and assessing of hydrographic surveys, accommodation of new and emerging technologies, and inclusion of hydrographic surveys conducted for purposes other than safety of navigation. By design, it is expandable and can evolve in future S-44 editions. The Matrix can be used both as a tool when specifying a survey, but also as a tool for classification of data after a completed survey.
 
-It is important to note that the <<sec-matrix-description,Matrix>> alone does not define any standards for hydrographic survey.  Safety of navigation survey standards (as defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>>) are referenced to the <<sec-matrix-description,Matrix>> criteria and the <<sec-matrix-description,Matrix>> can be used to customise and enhance these minimum standards.  Standards for surveys conducted for purposes other than safety of navigation (e.g. geophysical, oil and gas, dredging, and geotechnical) are not currently defined in this document.  However, the range of uncertainties presented in the <<sec-matrix-description,Matrix>> was designed to accommodate these surveys and to provide a common framework for tasking and assessing hydrographic surveys in general.
+It is important to note that the <<sec-matrix-description,Matrix>> alone does not define any standards for hydrographic survey. Safety of navigation survey standards (as defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>>) are referenced to the <<sec-matrix-description,Matrix>> criteria and the <<sec-matrix-description,Matrix>> can be used to customise and enhance these minimum standards. Standards for surveys conducted for purposes other than safety of navigation (e.g. geophysical, oil and gas, dredging, and geotechnical) are not currently defined in this document. However, the range of uncertainties presented in the <<sec-matrix-description,Matrix>> was designed to accommodate these surveys and to provide a common framework for tasking and assessing hydrographic surveys in general.
 
-Additionally, with the emergence of new nautical products and associated specifications / data models (e.g. Electronic Nautical Charts (ENC) and S-101 ENC Product Specification), additional types of information will be available to the mariner.  The <<sec-matrix-description,Matrix>> can be used to help define and categorise the increasing variety of data that will be used in these evolving products.
+Additionally, with the emergence of new nautical products and associated specifications / data models (e.g. Electronic Nautical Charts (ENC) and S-101 ENC Product Specification), additional types of information will be available to the mariner. The <<sec-matrix-description,Matrix>> can be used to help define and categorise the increasing variety of data that will be used in these evolving products.
 
 See <<annex-matrix-guidance>> for guidance and additional information on how to use the Specification <<sec-matrix-description,Matrix>>.
 
@@ -388,7 +388,7 @@ See <<annex-matrix-guidance>> for guidance and additional information on how to 
 [[sec-matrix]]
 === MATRIX
 
-<<sec-matrix-description,Matrix>> for Hydrographic Surveys.  To be read in conjunction with the full text set out in this document, m = metres, all <<bm-uncertainty,uncertainties>> at 95% <<bm-confident-level,confidence level>>.
+<<sec-matrix-description,Matrix>> for Hydrographic Surveys. To be read in conjunction with the full text set out in this document, m = metres, all <<bm-uncertainty,uncertainties>> at 95% <<bm-confident-level,confidence level>>.
 
 [[tbl-6]]
 [%unnumbered,cols="^a,<a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a"]
@@ -835,7 +835,7 @@ a|As Req to GT
 [[bm-note-2]]
 [NOTE]
 ====
-PHY = Physical Sampling.  VIS = Visual/Optical Analysis.  LAB = Laboratory Analysis.  INF = Inference Technique.  w/ = With.  GT = Ground Truth.  As Req to GT = As Required to Ground Truth any Inference Technique (see <<sec-nature-of-the-bottom>>).
+PHY = Physical Sampling. VIS = Visual/Optical Analysis. LAB = Laboratory Analysis. INF = Inference Technique. w/ = With. GT = Ground Truth. As Req to GT = As Required to Ground Truth any Inference Technique (see <<sec-nature-of-the-bottom>>).
 ====
 
 [%portrait]

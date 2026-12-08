@@ -25,7 +25,7 @@
 [source]
 ----
 .highlight {
-  background-color: #f79646;;
+ background-color: #f79646;;
 }
 ----
 
