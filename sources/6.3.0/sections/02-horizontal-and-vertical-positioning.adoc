@@ -35,7 +35,7 @@ This essential resolution 3/1919, as amended, is available in the IHO Publicatio
 [[sec-uncertainty]]
 === Uncertainty
 
-This standard addresses <<bm-total-propagated-uncertainty,total propagated uncertainty>> (<<bm-total-propagated-uncertainty,TPU>>) by the two components; <<bm-total-horizontal-uncertainty,total horizontal uncertainty>> (<<bm-total-horizontal-uncertainty,THU>>) and <<bm-total-vertical-uncertainty,total vertical uncertainty>> (<<bm-total-vertical-uncertainty,TVU>>). The <<bm-total-vertical-uncertainty,THU>> and <<bm-total-horizontal-uncertainty,TVU>> values must be understood as an interval of ± the stated value.
+This standard addresses <<bm-total-propagated-uncertainty,total propagated uncertainty>> (<<bm-total-propagated-uncertainty,TPU>>) by the two components; <<bm-total-horizontal-uncertainty,total horizontal uncertainty>> (<<bm-total-horizontal-uncertainty,THU>>) and <<bm-total-vertical-uncertainty,total vertical uncertainty>> (<<bm-total-vertical-uncertainty,TVU>>). The <<bm-total-vertical-uncertainty,THU>> and <<bm-total-horizontal-uncertainty,TVU>> values must be understood as an interval of stem:[pm] the stated value.
 
 A statistical method, combining all sources of <<bm-uncertainty,uncertainty>> to determine both the horizontal and the vertical positioning <<bm-uncertainty,uncertainty>> should be adopted to obtain <<bm-total-horizontal-uncertainty,THU>> and <<bm-total-vertical-uncertainty,TVU>> respectively. The uncertainties at the 95% <<bm-confident-level,confidence level>> must be recorded with the survey data.
 

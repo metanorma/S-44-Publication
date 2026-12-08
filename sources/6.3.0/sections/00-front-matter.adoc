@@ -11,7 +11,7 @@ them is fully included in IHO Publication C-13, _Manual on Hydrography_
 
 This Publication (S-44) defines the standard applicable to hydrographic surveys and takes its place amongst the other International Hydrographic Organization (IHO) publications, designed to improve the safety of navigation, knowledge, and protection of the marine environment.
 
-Formal discussions on establishing standards for hydrographic surveys began at the 7^th^ International Hydrographic Conference (IHC) in 1957. The 1^st^ edition of S-44 entitled “Accuracy Standards Recommended for Hydrographic Surveys” was published in January 1968. Since then, the IHO has endeavoured to update this standard regularly to keep pace with the existing technologies and methods. Four successive editions have thus been released since the 1968 original issue: the 2^nd^ edition was published in 1982, the 3^rd^ in 1987, the 4^th^ in 1998, and finally, the 5^th^ edition in 2008. The point of these being to maintain continuity of the original idea throughout successive changes.
+Formal discussions on establishing standards for hydrographic surveys began at the 7^th^ International Hydrographic Conference (IHC) in 1957. The 1^st^ edition of S-44 entitled "Accuracy Standards Recommended for Hydrographic Surveys" was published in January 1968. Since then, the IHO has endeavoured to update this standard regularly to keep pace with the existing technologies and methods. Four successive editions have thus been released since the 1968 original issue: the 2^nd^ edition was published in 1982, the 3^rd^ in 1987, the 4^th^ in 1998, and finally, the 5^th^ edition in 2008. The point of these being to maintain continuity of the original idea throughout successive changes.
 
 By Circular Letter (CL) 68/2016 of 20 December 2016, the IHO established a Hydrographic Surveys Project Team (HSPT) tasked with updating the standard and in its CL 26/2017 further defined the composition of the team. The HSPT tasks consisted of three goals: firstly, evaluate the 5^th^ edition of the standard; secondly, prepare an S-44 6^th^ edition; and finally, if necessary, set up a permanent Working Group tasked with addressing all hydrographic surveys concerns. The HSPT team was comprised of representatives from the IHO Member States, observers from international organisations (IFHS and FIG), other expert contributors, and the Secretariat of the IHO.
 
@@ -43,9 +43,9 @@ NOTE: The publication of this new edition of the standard does not invalidate su
 [[front-document-history]]
 == Document History
 
-Changes to this Standard are coordinated by the  link:https://iho.int/en/hswg[IHO Hydrographic Surveys Working Group]. New editions will be made available via the IHO website.
+Changes to this Standard are coordinated by the link:https://iho.int/en/hswg[IHO Hydrographic Surveys Working Group]. New editions will be made available via the IHO website.
 
-   
+ 
 
 [[tbl-2]]
 [%unnumbered,cols="a,a,a"]
@@ -55,76 +55,76 @@ h|*Date*
 h|*Update Description*
 |6.0.0
 |September 2020
-a|Introduced:  
+a|Introduced: 
 
 * Exclusive Order
 
 * Matrix
 
-* Bathymetric Coverage  
+* Bathymetric Coverage 
 
-* Feature Search  
+* Feature Search 
 
-* Encourages use beyond safety of navigation  
+* Encourages use beyond safety of navigation 
 
-Updated:  
+Updated: 
 
-* Special Order to require full bathymetric coverage  
+* Special Order to require full bathymetric coverage 
 
-* Horizontal and vertical position for aids to navigation  
+* Horizontal and vertical position for aids to navigation 
 
-* Orders have been divided into requirements above and below the vertical reference frame  
+* Orders have been divided into requirements above and below the vertical reference frame 
 
-* Focus on being technology independent  
+* Focus on being technology independent 
 
-Aligned:  
+Aligned: 
 
-* Vocabulary revised to align with terms in metrology  
+* Vocabulary revised to align with terms in metrology 
 |6.1.0
 |September 2022
-a|Clarified:  
+a|Clarified: 
 
-* Reference frame/system  
+* Reference frame/system 
 
-* Uncertainty component  
+* Uncertainty component 
 
-* Range line/leading lines  
+* Range line/leading lines 
 
-Updated:  
+Updated: 
 
-* Moved range/leading lines and sector lights from 5.6 to section 5.2  
+* Moved range/leading lines and sector lights from 5.6 to section 5.2 
 |6.2.0
 |October 2024
-a|Clarified:  
+a|Clarified: 
 
-* A priori uncertainty and a posteriori uncertainty  
+* A priori uncertainty and a posteriori uncertainty 
 
-* Total horizontal uncertainty  
+* Total horizontal uncertainty 
 
-Updated:  
+Updated: 
 
-* 3.8 Nature of the Bottom and associated parameters in the Matrix  
+* 3.8 Nature of the Bottom and associated parameters in the Matrix 
 |6.3.0
-|October 2026 (_Estimate_)
-a|Clarified:  
+|October 2026 (_Estimate_)
+a|Clarified: 
 
-* Bathymetric coverage < 100%  
+* Bathymetric coverage < 100% 
 
 * Bathymetric coverage > 100%
 
 * Inputs for determination of TVU and THU for achieved survey results
 
-Updated:  
+Updated: 
 
-* Tides chapter (changed water flow to surface current)  
+* Tides chapter (changed water flow to surface current) 
 
-Aligned:  
+Aligned: 
 
-* Terms with metrology (see glossary)  
+* Terms with metrology (see glossary) 
 
-* Geodetic terms (datum, geodetic reference frame, reference system)  
+* Geodetic terms (datum, geodetic reference frame, reference system) 
 
-* S-44 metadata with S-100 metadata  
+* S-44 metadata with S-100 metadata 
 
 Formatting:
 

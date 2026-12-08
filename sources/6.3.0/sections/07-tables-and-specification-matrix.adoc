@@ -11,7 +11,7 @@ As in previous editions, this edition of S-44 presents key elements of safety of
 
 Minimum bathymetry standards are defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>>. Other minimum standards for positioning and surface current measurement parameters are defined in <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>>. Both tables must be read in conjunction with the detailed text in this document.
 
-As stated above, all standards defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> are included in the specification <<sec-matrix-description,Matrix>> within ranges of specification values which are available to enhance and customise safety of navigation surveys. Although the <<sec-matrix-description,Matrix>> is available for this purpose, its usage must not reduce the minimum standards defined for safety of navigation survey orders. See Annex A for guidance on how to use the Specification <<sec-matrix-description,Matrix>>.
+As stated above, all standards defined in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> and <<sec-table-2-other-minimum-standards-for-safety-of-navigation-sur,Table 2>> are included in the specification <<sec-matrix-description,Matrix>> within ranges of specification values which are available to enhance and customise safety of navigation surveys. Although the <<sec-matrix-description,Matrix>> is available for this purpose, its usage must not reduce the minimum standards defined for safety of navigation survey orders. See Annex A for guidance on how to use the Specification <<sec-matrix-description,Matrix>>.
 
 [[sec-bathymetry-standards]]
 ==== Bathymetry Standards
@@ -177,9 +177,9 @@ a|5%
 a|5%
 
 *Bh3
-a|≤ 100%
+a|stem:[<=] 100%
 
-*≤ Bh9
+*stem:[<=] Bh9
 a|100%
 
 *Bh9
@@ -546,7 +546,7 @@ h|*h*
 [[note-1]]
 [NOTE]
 ====
-To use the parameter “_b_”, as a percentage of depth, multiply it by 100.
+To use the parameter "_b_", as a percentage of depth, multiply it by 100.
 ====
 
 [[tbl-7]]
@@ -609,7 +609,7 @@ h|*c*
 |10
 |5
 |2
-|1  
+|1 
 |0.5
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -626,9 +626,9 @@ a|*Coastline* <<bm-total-horizontal-uncertainty,THU>>
 |10
 |5
 |1
-|0.5  
-|0.25  
-|0.1  
+|0.5 
+|0.25 
+|0.1 
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -677,7 +677,7 @@ h|*g*
 |0.5
 |0.2
 |0.1
-|0.05  
+|0.05 
 |0.01
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -692,7 +692,7 @@ h|*h*
 |0.5
 |0.3
 |0.1
-|0.05  
+|0.05 
 |0.01
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -708,7 +708,7 @@ h|*i*
 |0.5
 |0.2
 |0.1
-|0.05  
+|0.05 
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]

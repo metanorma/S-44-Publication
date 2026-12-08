@@ -10,11 +10,11 @@ This annex is *not* an integral part of the S-44 Standards and will be removed w
 
 *REFERENCES:* Content from the following references was used in the composition of this Annex.
 
-IHO S-100, The Universal Hydrographic Data Model – Edition 3.0.0
+IHO S-100, The Universal Hydrographic Data Model -- Edition 3.0.0
 
-IHO S-102, Bathymetric Surface Product Specification – Edition 1.0.0
+IHO S-102, Bathymetric Surface Product Specification -- Edition 1.0.0
 
-IHO B-11, IHO-IOC GEBCO Cook Book – September 2018
+IHO B-11, IHO-IOC GEBCO Cook Book -- September 2018
 
 ISO 19107:2003 Geographic Information - Spatial Schema
 
@@ -22,15 +22,15 @@ ISO 19115:2003 Geographic Information - Metadata
 
 ISO 19123:2005 Geographic Information - Schema for Coverage Geometry and Functions
 
-Open Navigation Surface Working Group (ONSWG), Requirements Document – Version 1.0
+Open Navigation Surface Working Group (ONSWG), Requirements Document -- Version 1.0
 
 Open Navigation Surface Working Group, Format Specification Document - Description of Bathymetric Attributed Grid Object (BAG) - Version 1.6.3
 
-Open Navigation Surface Working Group, A Variable Resolution Grid Extension for BAG Files – Version 1.2
+Open Navigation Surface Working Group, A Variable Resolution Grid Extension for BAG Files -- Version 1.2
 
-Digital Elevation Model Technologies and Applications: The DEM User’s Manual – 3^rd^ Edition
+Digital Elevation Model Technologies and Applications: The DEM User's Manual -- 3^rd^ Edition
 
-GEBCO – Frequently Asked Questions:
+GEBCO -- Frequently Asked Questions:
 
 link:https://www.gebco.net/about_us/faq/%23creating_a_bathy_grid[https://www.gebco.net/about_us/faq/#creating_a_bathy_grid]
 
@@ -44,7 +44,7 @@ Gridded <<bm-bathymetric-model,bathymetric models>> are also used for small-scal
 [[sec-d-2definitions]]
 === Definitions
 
-*Area Representation*: Representation of gridded data where the entire cell is assumed to be the same value, and changes only occur at the borders of cells. (The DEM User’s Manual)
+*Area Representation*: Representation of gridded data where the entire cell is assumed to be the same value, and changes only occur at the borders of cells. (The DEM User's Manual)
 
 [[bm-bathymetric-model]]
 *Bathymetric model:* Digital representation of the topography of the bottom by coordinates and depths.
@@ -61,7 +61,7 @@ Gridded <<bm-bathymetric-model,bathymetric models>> are also used for small-scal
 
 *Pixel Centred Registration*: Registration method where grid nodes are centred in the grid cells. (GEBCO)
 
-*Surface Representation*: Representation of gridded data where the grid node represents the surface value at the centroid of each cell. The area between cell centres is assumed to be a value between that of adjacent cells. (The DEM User’s Manual)
+*Surface Representation*: Representation of gridded data where the grid node represents the surface value at the centroid of each cell. The area between cell centres is assumed to be a value between that of adjacent cells. (The DEM User's Manual)
 
 [[bm-uncertainty-type]]
 *Uncertainty Type:* The type of calculation that has been used to calculate the uncertainty associated with a grid node.
@@ -116,9 +116,9 @@ The following list provides some of the methods commonly used when gridding bath
 * The *Total Propagated Uncertainty (<<bm-total-propagated-uncertainty,TPU>>) Weighted Mean* method makes use of the elevation and associated total propagated <<bm-uncertainty,uncertainty>> for each contributing depth estimate to compute a weighted average depth for each nodal position.
 * The *Combined Uncertainty and Bathymetric Estimator (CUBE)* algorithm makes use of the elevation and associated total propagated <<bm-uncertainty,uncertainty>> for each contributing sounding to compute one or many hypotheses for an area of interest. The resulting hypotheses are used to estimate statistical representative depths at each nodal position.
 * The *Nearest Neighbour* method identifies the depth value of the nearest sounding in distance from the nodal point within an area of interest. This method does not consider values from other neighbouring points.
-* The *Natural Neighbour* interpolation method identifies and weights (as a function of the inverse of the surface of the smallest polygon – Voronoi tessellation – around the sounding value) a subset of input samples within the area of interest to interpolate the final nodal value.
+* The *Natural Neighbour* interpolation method identifies and weights (as a function of the inverse of the surface of the smallest polygon -- Voronoi tessellation -- around the sounding value) a subset of input samples within the area of interest to interpolate the final nodal value.
 * The *Polynomial Tendency* gridding method attempts to fit a polynomial trend, or best fit surface to a set of input data points. This method can project trends into areas with little to no data, but does not work well when there is no discernible trend within the data set.
-* The *Spline* gridding method estimates nodal depths using a mathematical function to minimise overall surface curvature. The final “smoothed” surface passes exactly through the contributing input depth estimates. This Spline algorithm is considered a sparse data gridding method.
+* The *Spline* gridding method estimates nodal depths using a mathematical function to minimise overall surface curvature. The final "smoothed" surface passes exactly through the contributing input depth estimates. This Spline algorithm is considered a sparse data gridding method.
 * The *Kriging* gridding method is a geostatistical interpolation method that generates an estimated surface from a scattered set of points with a known depth.
 
 [[sec-d-5grid-uncertainty]]
@@ -128,7 +128,7 @@ The <<bm-uncertainty,uncertainty>> associated with the elevation value contained
 
 *Raw Standard Deviation* is the standard deviation of samples that contributed to the node.
 
-*Standard Deviation Estimator* is the standard deviation of samples captured by a hypothesis algorithm (e.g. CUBE’s standard output of <<bm-uncertainty,uncertainty>>).
+*Standard Deviation Estimator* is the standard deviation of samples captured by a hypothesis algorithm (e.g. CUBE's standard output of <<bm-uncertainty,uncertainty>>).
 
 *Product Uncertainty* is a blend of Standard Deviation Estimator <<bm-uncertainty,uncertainty>> and other measures which may include Raw Standard Deviation, and the average vertical <<bm-uncertainty,uncertainty>> from the subset of samples used to generate the hypothesis that represents the node.
 

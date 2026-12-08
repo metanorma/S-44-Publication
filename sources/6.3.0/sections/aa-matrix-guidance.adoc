@@ -13,7 +13,7 @@ The criteria are derived through a series of alphanumeric codes which reference 
 . The second character is a lower-case letter referencing the intended criteria by row.
 . The third character is a number referencing the intended criteria value by column.
 
-The string should include only those parameters and data types required for both specification and classification of surveys. Omission of a cell reference indicates that there is no requirement for the associated criteria and that “0” should be used in required formulas.
+The string should include only those parameters and data types required for both specification and classification of surveys. Omission of a cell reference indicates that there is no requirement for the associated criteria and that "0" should be used in required formulas.
 
 [[tbl-matrix-classes-and-description]]
 .Matrix Classes and Description
@@ -49,7 +49,7 @@ image::figure-example-pb4-derivation-of-fixed-aids-features-significant-to.png[]
 
 ==== Table Examples
 
-The following table presents two examples of “Matrix Realisations”: Order 1a Surveys, and a Customised Specification. This table includes the values associated with a <<sec-matrix-description,Matrix>> cell. Although it may be helpful to provide those values in a technical specification for a survey, it is not explicitly necessary to communicate the requirement. Cells in colour highlight the differences between Order 1a and the customised specification, which is more demanding. Where no value exists for the specified survey order (e.g. third column below), the user must select customised values from the Matrix table.
+The following table presents two examples of "Matrix Realisations": Order 1a Surveys, and a Customised Specification. This table includes the values associated with a <<sec-matrix-description,Matrix>> cell. Although it may be helpful to provide those values in a technical specification for a survey, it is not explicitly necessary to communicate the requirement. Cells in colour highlight the differences between Order 1a and the customised specification, which is more demanding. Where no value exists for the specified survey order (e.g. third column below), the user must select customised values from the Matrix table.
 
 [[tbl-11]]
 [%unnumbered,cols="^a,<a,^a,^a,^a,^a,^a,^a"]
@@ -99,14 +99,14 @@ h|*e*
 |
 a|2
 
-(≤40 m)
+(stem:[<=]40 m)
 a|Be5
 
-(≤40 m)
+(stem:[<=]40 m)
 |
 a|1
 
-(≤40 m) td-style:[background-color:#e2efda]
+(stem:[<=]40 m) td-style:[background-color:#e2efda]
 |Be6 td-style:[background-color:#e2efda]
 h|*f*
 a|*Feature Detection*
@@ -133,8 +133,8 @@ h|*g*
 h|*h*
 |*Bathymetric Coverage* [%]
 |
-|≤ 100
-|≤ Bh9
+|stem:[<=] 100
+|stem:[<=] Bh9
 |
 |100 td-style:[background-color:#e2efda]
 |Bh9 td-style:[background-color:#e2efda]
@@ -270,17 +270,17 @@ h|*Bottom Sampling Spacing*
 
 ==== Text String Examples
 
-The following text strings present examples of “Matrix Realisations”: Order 1a Surveys, and a Crowd Sourced dataset example.
+The following text strings present examples of "Matrix Realisations": Order 1a Surveys, and a Crowd Sourced dataset example.
 
 *Order 1a Matrix text string example:*
 
 Classified according to the S-44 Matrix as:
 
-_Ba8, Bb3, Bc8, Bd6, Be5 (≤40m), Bf3 (>40m), Bg9, ≤Bh9, Pa6, Pb3, Pc3, Pd2, Pe2, Pf3, Pg2, Ph3, Pi4, Wa1, Wb5._
+_Ba8, Bb3, Bc8, Bd6, Be5 (stem:[<=]40m), Bf3 (>40m), Bg9, stem:[<=]Bh9, Pa6, Pb3, Pc3, Pd2, Pe2, Pf3, Pg2, Ph3, Pi4, Wa1, Wb5._
 
 Can be divided into the separate parts as not all parameters need to be surveyed at all times depending on area and survey specification requirements. Classified according to the S-44 Matrix as:
 
- - Bathymetry: _Ba8, Bb3, Bc8, Bd6, Be5 (≤40m), Bf3 (>40m), Bg9, ≤ Bh9_
+ - Bathymetry: _Ba8, Bb3, Bc8, Bd6, Be5 (stem:[<=]40m), Bf3 (>40m), Bg9, stem:[<=] Bh9_
 
  - Fixed Objects, Aids, Features Above the Vertical Reference Significant to Navigation: _Pa6, Pb3_
 
@@ -298,7 +298,7 @@ Can be divided into the separate parts as not all parameters need to be surveyed
 
 *Crowd Sourced Dataset Example:*
 
-A “Crowd Sourced” bathymetric dataset acquired in deep water, with a single beam echosounder and no sound velocity correction, could be classified by the use of <<bm-total-vertical-uncertainty,TVU>> and <<bm-total-horizontal-uncertainty,THU>> (the coverage is of no use if it is not a systematically performed survey):
+A "Crowd Sourced" bathymetric dataset acquired in deep water, with a single beam echosounder and no sound velocity correction, could be classified by the use of <<bm-total-vertical-uncertainty,TVU>> and <<bm-total-horizontal-uncertainty,THU>> (the coverage is of no use if it is not a systematically performed survey):
 
 Classified according to the S-44 Matrix as: _Ba3, Bc5, Bd3_
 
@@ -306,7 +306,7 @@ Classified according to the S-44 Matrix as: _Ba3, Bc5, Bd3_
 
 The use of text strings for classification of datasets should be articulated with a clear reference to the <<sec-classification-of-safety-of-navigation-surveys,S-44 Survey Order>> and / or <<sec-matrix-description,Matrix>>, highlighting any variance from the Survey Order. 
 
-Examples could be: _“Classified according to the S-44 Matrix as: (Ba8, Bb3...)”_ or _“Classified according to the S-44 Survey Order and Matrix as: Special Order, *Ba12*”_ (where Ba12 shows a further augmentation of Special Order in this case).
+Examples could be: _"Classified according to the S-44 Matrix as: (Ba8, Bb3...)"_ or _"Classified according to the S-44 Survey Order and Matrix as: Special Order, *Ba12*"_ (where Ba12 shows a further augmentation of Special Order in this case).
 
 NOTE: the use of text strings alone has a higher probability of translation error.
 
@@ -540,7 +540,7 @@ h|*c*
 |td-style:[background-color:#f79646] 10
 |5
 |2
-|1  
+|1 
 |0.5
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -557,9 +557,9 @@ a|*Coastline* <<bm-total-horizontal-uncertainty,THU>>
 |td-style:[background-color:#f79646] 10
 |5
 |1
-|0.5  
-|0.25  
-|0.1  
+|0.5 
+|0.25 
+|0.1 
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -608,7 +608,7 @@ h|*g*
 |0.5
 |0.2
 |0.1
-|0.05  
+|0.05 
 |0.01
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -623,7 +623,7 @@ h|*h*
 |0.5
 |0.3
 |0.1
-|0.05  
+|0.05 
 |0.01
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
@@ -639,7 +639,7 @@ h|*i*
 |td-style:[background-color:#f79646] 0.5
 |0.2
 |0.1
-|0.05  
+|0.05 
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]
 |td-style:[background-color:#bfbfbf]

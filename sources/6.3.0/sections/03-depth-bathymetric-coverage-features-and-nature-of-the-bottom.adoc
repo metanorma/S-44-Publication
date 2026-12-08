@@ -30,7 +30,7 @@ In areas with larger tidal ranges where the drying zone is sometimes navigable d
 
 Recognising that there are both depth-dependent and depth-independent <<bm-error,error>> sources that affect the measurements of depths, the formula below is used to compute the maximum allowable vertical measurement uncertainty.
 
-The parameters “a” and “b”, together with the depth “d”, have to be introduced into the formula below in order to calculate the maximum allowable TVU:
+The parameters "a" and "b", together with the depth "d", have to be introduced into the formula below in order to calculate the maximum allowable TVU:
 
 [stem%unnumbered]
 ++++
@@ -45,12 +45,12 @@ stem:[b]:: is a coefficient which represents that portion of the <<bm-uncertaint
 
 stem:[d]:: is the depth
 
-<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> specifies the parameters “a” and “b” to compute the maximum allowable <<bm-total-vertical-uncertainty,TVU>> of <<bm-reduced-depths,reduced depths>> for each survey order. The <<bm-total-vertical-uncertainty,total vertical uncertainties>> of depth measurements calculated with a 95 % <<bm-confident-level,confidence level>> must not exceed this value.
+<<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>> specifies the parameters "a" and "b" to compute the maximum allowable <<bm-total-vertical-uncertainty,TVU>> of <<bm-reduced-depths,reduced depths>> for each survey order. The <<bm-total-vertical-uncertainty,total vertical uncertainties>> of depth measurements calculated with a 95 % <<bm-confident-level,confidence level>> must not exceed this value.
 
 [[sec-feature-detection]]
 === Feature Detection
 
-Minimum standards for <<bm-feature-detection,feature detection>> are specified in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>>. A cubic <<bm-feature,feature>> is used as a basic shape reference for the system’s feature detection ability and implies a symmetrical 3-D shape of six equal square sides.
+Minimum standards for <<bm-feature-detection,feature detection>> are specified in <<sec-table-1-minimum-bathymetry-standards-for-safety-of-navigatio,Table 1>>. A cubic <<bm-feature,feature>> is used as a basic shape reference for the system's feature detection ability and implies a symmetrical 3-D shape of six equal square sides.
 
 In assessing a survey system's <<bm-feature-detection,feature detection>> ability, the entire survey system, including equipment, methodologies, procedures, and personnel, must be assessed. It is the responsibility of the hydrographic office or authority that is gathering the data to assess the capability of any proposed survey systems to detect <<bm-significant-feature,significant features>>.
 
@@ -73,7 +73,7 @@ The concept of <<bm-bathymetric-coverage,bathymetric coverage>> was introduced i
 [[sec-100-bathymetric-coverage]]
 ==== 100% Bathymetric Coverage
 
-A 100% <<bm-bathymetric-coverage,bathymetric coverage>> should be interpreted as “full” <<bm-bathymetric-coverage,bathymetric coverage>>. 100% <<bm-bathymetric-coverage,bathymetric coverage>> does not guarantee continuous depth measurements, since the depth measurements are discrete and based on the inherent physical and survey instrumentation limitations.
+A 100% <<bm-bathymetric-coverage,bathymetric coverage>> should be interpreted as "full" <<bm-bathymetric-coverage,bathymetric coverage>>. 100% <<bm-bathymetric-coverage,bathymetric coverage>> does not guarantee continuous depth measurements, since the depth measurements are discrete and based on the inherent physical and survey instrumentation limitations.
 
 [[sec-less-than-100-bathymetric-coverage]]
 ==== Less than 100% Bathymetric Coverage
@@ -105,7 +105,7 @@ The hydrographic office or authority, responsible for survey quality, may define
 
 For an object which has previously been recorded/presented in a chart, document, electronic publication, or database, it is recommended to confirm or disprove the existence of those charted objects such as rocks, wrecks, obstructions, aids to navigation, and doubtful data. Findings should be addressed in the report of survey.
 
-Doubtful data includes, but is not limited to, data which are usually denoted on charts by PA (Position Approximate), PD (Position Doubtful), ED (Existence Doubtful), SD (Sounding Doubtful), or as “reported danger”. Charted objects should be confirmed or disproved relative to their charted position.
+Doubtful data includes, but is not limited to, data which are usually denoted on charts by PA (Position Approximate), PD (Position Doubtful), ED (Existence Doubtful), SD (Sounding Doubtful), or as "reported danger". Charted objects should be confirmed or disproved relative to their charted position.
 
 No empirical formula for defining the search area can cover all situations. For object confirmation or disproval it is recommended that the search radius should be at least 3 times the estimated position <<bm-uncertainty,uncertainty>> of the reported hazard. If a charted object is not located or indicated within the search radius, the charted object can then be recommended as disproved.
 
@@ -129,7 +129,7 @@ There are currently no IHO safety of navigation standards for bottom characteris
 
 The acoustic backscattering strength of the bottom is commonly recorded since this data can aid in characterising geographic areas with different acoustic responses which imply different seafloor nature at no additional survey cost. The backscattering strength is directly linked to bottom characteristics such as sediment composition (e.g. density, grain size, presence of shells), roughness (e.g. sand ripples, gravel beds, bedrock), benthic life (e.g. shell colonies, coral reef, seagrass meadows, buried organisms), or other geological components (e.g. fluid mud, shallow gas areas). The delineated seabed, characterised from the mosaic, can be used to inform and optimise the positions where seafloor samplings should be collected.
 
-For guidelines on the acquisition and use of acoustic backscatter see, “Backscatter measurements by seafloor-mapping sonars. Guidelines and Recommendations'' (link:https://doi.org/10.5281/zenodo.10089261[https://doi.org/10.5281/zenodo.10089261]). Note that these recommendations are for optimal recording of backscatter data and may not be conducive to optimal bathymetry. Trade-offs may be required depending on survey objectives.
+For guidelines on the acquisition and use of acoustic backscatter see, "Backscatter measurements by seafloor-mapping sonars. Guidelines and Recommendations'' (link:https://doi.org/10.5281/zenodo.10089261[https://doi.org/10.5281/zenodo.10089261]). Note that these recommendations are for optimal recording of backscatter data and may not be conducive to optimal bathymetry. Trade-offs may be required depending on survey objectives.
 
 [[sec-3-8-2-optical-backscatter]]
 ==== Optical Backscatter
