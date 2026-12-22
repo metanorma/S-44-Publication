@@ -17,18 +17,6 @@
 
 // Cover photograph extracted from the source document; the metanorma-iho flavor renders the publication cover from the bibliographic metadata above.
 
-[.preface]
-== metanorma-extension
-
-=== user-css
-
-[source]
-----
-.highlight {
- background-color: #f79646;;
-}
-----
-
 include::sections/00-front-matter.adoc[]
 
 include::sections/01-classification-of-safety-of-navigation-surveys.adoc[]

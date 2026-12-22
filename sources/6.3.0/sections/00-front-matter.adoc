@@ -1,13 +1,13 @@
 
-[NOTE,beforeclauses=true]
+[.preface]
+[[front-preface]]
+== Preface
+
+[NOTE]
 ====
 <<annex-guidelines-quality-management>>, <<annex-guidance-priori>> and <<annex-gridded-bathymetry>> will be removed from this document when the information contained in
 them is fully included in IHO Publication C-13, _Manual on Hydrography_
 ====
-
-[.preface]
-[[front-preface]]
-== Preface
 
 This Publication (S-44) defines the standard applicable to hydrographic surveys and takes its place amongst the other International Hydrographic Organization (IHO) publications, designed to improve the safety of navigation, knowledge, and protection of the marine environment.
 
@@ -41,12 +41,14 @@ NOTE: The publication of this new edition of the standard does not invalidate su
 
 [.preface]
 [[front-document-history]]
-== Document History
+== Document history
 
 Changes to this Standard are coordinated by the link:https://iho.int/en/hswg[IHO Hydrographic Surveys Working Group]. New editions will be made available via the IHO website.
 
  
 
+// Alignment note: this Document History table may later align with the revix
+// revision-history model - see issue #9.
 [[tbl-2]]
 [%unnumbered,cols="a,a,a"]
 |===
