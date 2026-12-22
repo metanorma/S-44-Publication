@@ -1,6 +1,6 @@
 [[annex-matrix-guidance]]
 [appendix]
-== Matrix Guidance
+== Matrix guidance
 
 [[sec-introduction-8]]
 === Introduction
@@ -41,13 +41,13 @@ h|*N*
 image::figure-example-pb4-derivation-of-fixed-aids-features-significant-to.png[]
 
 [[sec-examples-of-matrix-realisations]]
-=== Examples of Matrix Realisations:
+=== Examples of matrix realisations:
 
-==== Matrix Representations
+==== Matrix representations
 
 <<sec-matrix-description,Matrix>> realisations may be communicated in a variety of representations including: diagrams, tables, text strings, and shaded matrices.
 
-==== Table Examples
+==== Table examples
 
 The following table presents two examples of "Matrix Realisations": Order 1a Surveys, and a Customised Specification. This table includes the values associated with a <<sec-matrix-description,Matrix>> cell. Although it may be helpful to provide those values in a technical specification for a survey, it is not explicitly necessary to communicate the requirement. Cells in colour highlight the differences between Order 1a and the customised specification, which is more demanding. Where no value exists for the specified survey order (e.g. third column below), the user must select customised values from the Matrix table.
 
@@ -268,7 +268,7 @@ h|*Bottom Sampling Spacing*
 |Nb1 td-style:[background-color:#e2efda]
 |===
 
-==== Text String Examples
+==== Text string examples
 
 The following text strings present examples of "Matrix Realisations": Order 1a Surveys, and a Crowd Sourced dataset example.
 
@@ -313,11 +313,11 @@ NOTE: the use of text strings alone has a higher probability of translation erro
 [%landscape]
 <<<
 
-==== Matrix Example
+==== Matrix example
 
 Example: Order 1b using the SPECIFICATION MATRIX
 
-m = metres, all <<bm-uncertainty,uncertainties>> at 95% <<bm-confident-level,confidence level>>, span:highlight[&nbsp;&nbsp;] Order 1b cells
+m = metres, all <<bm-uncertainty,uncertainties>> at 95% <<bm-confident-level,confidence level>>, image:swatch-order-1b.png[width=14] Order 1b cells
 
 [[tbl-12]]
 [%unnumbered,cols="^a,<a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a,^a"]
